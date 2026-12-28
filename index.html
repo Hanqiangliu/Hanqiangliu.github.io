@@ -188,6 +188,36 @@ button:not(header button){background:#ffffff}
 .portrait-photo{border-color:#ffffff}
 @media(max-width:650px){header{background:#00f000!important}}
 
+
+
+/* Publications layout fix: keep the citation column flexible and readable */
+#pub .pub{
+  display:grid;
+  grid-template-columns:58px 42px minmax(0,1fr);
+  width:100%;
+  min-width:0;
+  align-items:start;
+  column-gap:12px;
+}
+#pub .pub-year,#pub .pub-index{
+  white-space:nowrap;
+}
+#pub .pub p{
+  display:block;
+  width:100%;
+  min-width:0;
+  max-width:none;
+  margin:0;
+  white-space:normal;
+  word-break:normal;
+  overflow-wrap:break-word;
+  line-height:1.85;
+}
+@media(max-width:650px){
+  #pub .pub{grid-template-columns:48px 34px minmax(0,1fr);column-gap:8px}
+  #pub .pub p{font-size:14px;line-height:1.8}
+}
+
 </style></head><body>
 <div class="top"></div><header><div class="head">
 <div class="brand">刘汉强 <small>ACADEMIC PROFILE · NORTHWEST A&F UNIVERSITY</small></div>
